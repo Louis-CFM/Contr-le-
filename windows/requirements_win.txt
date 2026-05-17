@@ -1,0 +1,6 @@
+pystray
+pyperclip
+Pillow
+pynput
+pywin32
+psutil
